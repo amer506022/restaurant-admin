@@ -1,0 +1,24 @@
+{
+  "name": "لوحة تحكم المطعم",
+  "short_name": "المطعم",
+  "description": "إدارة طلبات المطعم في الوقت الفعلي",
+  "start_url": "/orders",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1A1D27",
+  "background_color": "#0F1117",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "الطلبات الحية",
+      "short_name": "طلبات",
+      "url": "/orders",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
